@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wedding Invitation – Yasmine &amp; Omar</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#4a0b16; --wine-deep:#2e060d; --gold:#c9a45c; --gold-soft:#e6d3a3; --ivory:#f3ead6;
+  color-scheme:dark;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0; min-height:100vh; background:var(--wine-deep); color:var(--ivory);
+  font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif; font-size:1.2rem; line-height:1.6;
+  background-image:
+    radial-gradient(circle at 50% 0%, #6b1222 0%, transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 4l6 14 14-6-6 14 14 6-14 6 6 14-14-6-6 14-6-14-14 6 6-14-14-6 14-6-6-14 14 6z' fill='none' stroke='%23c9a45c' stroke-opacity='.09'/%3E%3C/svg%3E");
+}
+main{max-width:720px;margin:0 auto;padding:2.5rem 1.25rem 3rem;text-align:center}
+.bismillah{font-family:'Amiri',serif;font-size:1.6rem;color:var(--gold);margin:0 0 1.5rem}
+.arch{position:relative;max-width:460px;margin:0 auto;aspect-ratio:400/560}
+.arch svg{position:absolute;inset:0;width:100%;height:100%}
+.arch .inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18% 16% 12%}
+.lead{margin:0 0 .6rem;color:var(--gold-soft);font-size:1.15rem;line-height:1.5}
+.names{margin:.4rem 0;font-weight:500;font-size:clamp(2.3rem,9vw,3.4rem);line-height:1.1;color:var(--ivory)}
+.amp{display:block;font-size:1.6rem;color:var(--gold);margin:.15rem 0}
+.sub{margin:.8rem 0 0;color:var(--gold-soft);font-size:1.1rem}
+.details{margin-top:2.5rem;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:.5rem 0}
+.row{padding:1.5rem 1rem}
+.row+.row{border-top:1px solid rgba(201,164,92,.35)}
+.row h2{margin:0 0 .4rem;font-weight:600;font-size:1.05rem;color:var(--gold);letter-spacing:.12em}
+.row p{margin:0;font-size:1.5rem;line-height:1.35}
+.row small{display:block;margin-top:.35rem;font-size:1.05rem;color:var(--gold-soft)}
+.btn{display:inline-block;margin-top:2rem;padding:.8rem 2.2rem;border:1px solid var(--gold);color:var(--gold-soft);text-decoration:none;font-size:1.15rem;letter-spacing:.08em;transition:background .2s,color .2s}
+.btn:hover,.btn:focus-visible{background:var(--gold);color:var(--wine-deep);outline:none}
+.btn:focus-visible{outline:2px solid var(--ivory);outline-offset:3px}
+.closing{margin:2.5rem auto 0;max-width:34ch;color:var(--gold-soft);font-size:1.15rem}
+</style>
+</head>
+<body>
+<main>
+  <p class="bismillah" lang="ar" dir="rtl">بسم الله الرحمن الرحيم</p>
+
+  <section class="arch" aria-label="Invitation">
+    <svg viewBox="0 0 400 560" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+      <path d="M50 548V290A150 150 0 1 1 350 290V548Z" fill="#3a0911" fill-opacity=".75" stroke="#c9a45c" stroke-width="3"/>
+      <path d="M68 548V292A132 132 0 1 1 332 292V548Z" stroke="#c9a45c" stroke-opacity=".55" stroke-width="1"/>
+    </svg>
+    <div class="inner">
+      <p class="lead">Together with their families, we invite you to celebrate the marriage of</p>
+      <h1 class="names">Yasmine <span class="amp">&amp;</span> Omar</h1>
+      <p class="sub">Your presence would honour us</p>
+    </div>
+  </section>
+
+  <section class="details" aria-label="Wedding details">
+    <div class="row">
+      <h2>DATE</h2>
+      <p>Saturday, 12 June 2027</p>
+    </div>
+    <div class="row">
+      <h2>TIME</h2>
+      <p>7:00 PM</p>
+      <small>Guests are kindly asked to arrive by 6:30 PM</small>
+    </div>
+    <div class="row">
+      <h2>ADDRESS</h2>
+      <p>Riad Al Andalous<br>Route de l’Ourika, Marrakech</p>
+    </div>
+  </section>
+
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Route+de+l%27Ourika+Marrakech" target="_blank" rel="noopener">View on map</a>
+
+  <p class="closing">With joy and gratitude, we look forward to sharing this day with you.</p>
+</main>
+</body>
+</html>
